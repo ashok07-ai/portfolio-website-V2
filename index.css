@@ -452,3 +452,66 @@ a {
   color: white;
   border-bottom: 1px solid #777;
 }
+
+.contact-form{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #666;
+  padding: 15px 0;
+  color: white;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  color: #aaa;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  background: var(--background);
+  color: var(--dark);
+  border: none;
+  padding: 14px 30px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #d89a77;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  background: #292b28;
+  color: #aaa;
+  border-top: 1px solid #454641;
+  padding: 25px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 13px;
+}
+
+
+@media(max-width: 600px){
+  body{
+    background-color: green;
+  }
+}
